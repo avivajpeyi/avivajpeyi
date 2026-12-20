@@ -1,59 +1,10 @@
 {
   "username": "avivajpeyi",
-  "generatedAt": "2026-12-13T12:46:25.726Z",
-  "from": "2025-12-13T12:46:25.726Z",
-  "to": "2026-12-13T12:46:25.726Z",
-  "totalContributions": 3338,
+  "generatedAt": "2026-12-20T04:28:36.379Z",
+  "from": "2025-12-20T04:28:36.379Z",
+  "to": "2026-12-20T04:28:36.379Z",
+  "totalContributions": 3384,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 3
-    },
-    {
-      "date": "2025-12-18",
-      "count": 14,
-      "level": "FIRST_QUARTILE",
-      "color": "#9be9a8",
-      "weekday": 4
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 6
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1491,21 +1442,21 @@
     },
     {
       "date": "2026-07-14",
-      "count": 11,
+      "count": 14,
       "level": "FIRST_QUARTILE",
       "color": "#9be9a8",
       "weekday": 2
     },
     {
       "date": "2026-07-15",
-      "count": 1,
+      "count": 12,
       "level": "FIRST_QUARTILE",
       "color": "#9be9a8",
       "weekday": 3
     },
     {
       "date": "2026-07-16",
-      "count": 5,
+      "count": 7,
       "level": "FIRST_QUARTILE",
       "color": "#9be9a8",
       "weekday": 4
@@ -2555,9 +2506,58 @@
     },
     {
       "date": "2026-12-13",
-      "count": 4,
+      "count": 5,
       "level": "FIRST_QUARTILE",
       "color": "#9be9a8",
+      "weekday": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 6,
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
+      "weekday": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0,
+      "level": "NONE",
+      "color": "#ebedf0",
+      "weekday": 2
+    },
+    {
+      "date": "2026-12-16",
+      "count": 3,
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
+      "weekday": 3
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "level": "NONE",
+      "color": "#ebedf0",
+      "weekday": 4
+    },
+    {
+      "date": "2026-12-18",
+      "count": 19,
+      "level": "SECOND_QUARTILE",
+      "color": "#40c463",
+      "weekday": 5
+    },
+    {
+      "date": "2026-12-19",
+      "count": 15,
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
+      "weekday": 6
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "level": "NONE",
+      "color": "#ebedf0",
       "weekday": 0
     }
   ]
